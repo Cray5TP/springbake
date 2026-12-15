@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>.frame{width:1280px;height:640px;padding:60px 72px;display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+h1{font:800 50px/1.06 Inter;letter-spacing:-.035em;margin:22px 0 20px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--sonnet),var(--fable));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 20px/1.45 Inter;color:var(--text-secondary);max-width:540px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}.chip{font-size:14px;padding:9px 11px;gap:8px}.chip small{font-size:12px}
+.stat{padding:18px 18px 22px;position:relative}
+.stat img{width:100%;border-radius:10px;display:block;aspect-ratio:16/9;object-fit:cover;object-position:50% 40%}
+.badge{position:absolute;bottom:20px;right:22px;font:600 12px 'JetBrains Mono';color:#0b0c0e;background:var(--haiku);padding:5px 9px;border-radius:6px}
+.row{display:flex;justify-content:space-between;font:500 13px 'JetBrains Mono';color:var(--text-secondary);margin:14px 4px 5px}.row b{color:var(--text-primary);font-weight:500}
+.bar{height:12px;border-radius:4px;margin:0 4px}
+.note{font:400 13px/1.5 Inter;color:var(--text-tertiary);margin:12px 100px 0 4px}
+</style></head><body><div class="frame"><div>
+<div class="eyebrow">springbake</div>
+<h1>Rigid rope: <em>173 mm</em> inside the ball.<br>Baked: 0.0 mm.</h1>
+<p class="sub">Bake spring, gravity, damping, joint-limit and sphere-collider motion into Blender bone keyframes, headless, in pure Python.</p>
+<div class="chips"><span class="chip"><span class="dot" style="background:var(--sonnet)"></span>0.16 ms <small>per bone-frame</small></span>
+<span class="chip"><span class="dot" style="background:var(--haiku)"></span>0 NaN <small>84 settings</small></span>
+<span class="chip"><span class="dot" style="background:var(--fable)"></span>0 <small>limit violations</small></span></div></div>
+<div class="card stat"><span class="badge">MEASURED</span><img src="stills/s0038.png">
+<div class="row"><span>no bake: deepest point inside the ball</span><b>173 mm</b></div><div class="bar" style="background:var(--text-tertiary);width:100%"></div>
+<div class="row"><span>baked</span><b>0.0 mm</b></div><div class="bar" style="background:var(--sonnet);width:1%"></div>
+<div class="note">Blender 5.3.0, 8-bone rope, 144 frames, hand sweeping 0.5 m. Rendered with Cycles on CPU.</div></div></div></body></html>

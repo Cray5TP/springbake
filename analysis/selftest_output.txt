@@ -1,0 +1,11 @@
+PASS rig has 2 chains of 8 bones
+PASS bone count and frames  [16]
+PASS no NaN
+PASS bone length kept (< 1e-5 m)  [1.40e-07]
+PASS baked differs from rigid (tip moves > 5 cm)
+PASS rigid chain does hit the ball (test is meaningful)  [17.3 cm]
+PASS baked penetration is smaller and < 1 mm  [0.000 mm]
+PASS collisions happened  [397]
+PASS joint limit 0.2 rad never exceeded  [max 0.2000]
+PASS motion decays after the hand stops (last second < half of the peak)
+selftest: ALL PASS

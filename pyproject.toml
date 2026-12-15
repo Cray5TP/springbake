@@ -1,0 +1,21 @@
+[project]
+name = "springbake"
+version = "0.1.0"
+description = "Bake spring, gravity, damping, joint-limit and sphere-collider secondary motion into Blender bone keyframes, headless"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Cray5TP" }]
+requires-python = ">=3.9"
+dependencies = []  # the solver is pure Python; Blender supplies bpy
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/Cray5TP/springbake"
+
+[tool.setuptools]
+packages = ["springbake"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
