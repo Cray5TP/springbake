@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="굳은 밧줄은 공 안으로 173 mm, 굽기 후엔 0.0 mm. 실측." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="굳은 밧줄은 공 안으로 173 mm, 굽기 후엔 0.0 mm. 실측." width="100%"></p>
 
 <p align="center"><a href="README.md">🇬🇧 English</a></p>
 
@@ -16,7 +16,7 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-작동-방식">⚙️ 작동 방식</a> · <a href="#%EF%B8%8F-한계">⚠️ 한계</a></p>
 
-<p align="center"><img src="assets/results.png" alt="그림 0 같은 손, 같은 공: 왼쪽 밧줄은 굽지 않음(공 안으로 들어감), 오른쪽은 구움" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="그림 0 같은 손, 같은 공: 왼쪽 밧줄은 굽지 않음(공 안으로 들어감), 오른쪽은 구움" width="100%"></p>
 
 <p align="center"><img src="assets/demo.gif" alt="왼쪽: 굳은 밧줄, 오른쪽: 공을 피해 미끄러지는 밧줄" width="70%"><br><sub>시험 리그예요. 손 본이 3초 동안 흔들리고, 8본 밧줄이 매달려 있고, 금색 공이 길을 막아요. Blender Cycles CPU로 480×270 렌더했고, 전부 코드로 만들었어요.</sub></p>
 
@@ -73,10 +73,10 @@ SPRINGBAKE_BLENDER=/path/to/blender python -m pytest -q          # PowerShell: $
 - **굳은 체인과 비교:** 기본 `rope` 프리셋에서 구운 끝점은 굳은 끝점과 평균 37 cm 떨어지고(채찍처럼 휘두를 때 최대 1.69 m) 다시 멈춰요. 마지막 1초 끝점 속도는 0.005 m/s예요.
 
 <table><tr>
-<td width="50%"><img src="assets/fig1.png" alt="그림 1 본-프레임당 굽는 시간"><br><sub><b>그림 1</b> 밧줄 1·8·32개에서 본·프레임당 0.16~0.20 ms.</sub></td>
-<td width="50%"><img src="assets/fig2.png" alt="그림 2 안정성 스윕"><br><sub><b>그림 2</b> 84가지 설정: NaN 0, 제한 위반 0. 설정별 끝점 최고 속도.</sub></td>
+<td width="50%"><img src="assets/fig1.ko.png" alt="그림 1 본-프레임당 굽는 시간"><br><sub><b>그림 1</b> 밧줄 1·8·32개에서 본·프레임당 0.16~0.20 ms.</sub></td>
+<td width="50%"><img src="assets/fig2.ko.png" alt="그림 2 안정성 스윕"><br><sub><b>그림 2</b> 84가지 설정: NaN 0, 제한 위반 0. 설정별 끝점 최고 속도.</sub></td>
 </tr><tr>
-<td colspan="2"><img src="assets/fig3.png" alt="그림 3 구운 것과 굳은 것의 끝점·공 안 깊이"><br><sub><b>그림 3</b> 6초 동안 끝점 x 위치와 공 안 깊이, 구운 것 vs 굽지 않은 것.</sub></td>
+<td colspan="2"><img src="assets/fig3.ko.png" alt="그림 3 구운 것과 굳은 것의 끝점·공 안 깊이"><br><sub><b>그림 3</b> 6초 동안 끝점 x 위치와 공 안 깊이, 구운 것 vs 굽지 않은 것.</sub></td>
 </tr></table>
 
 ## ⚙️ 작동 방식
